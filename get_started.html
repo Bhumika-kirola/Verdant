@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/img/fevicon.png" type="image/png">
+    <title>Dashboard - Station Data</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="main.css" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <nav class="root-nav">
+        <div class="logo">
+            <a href="index.html"><img src="assets/img/logo (2).png" alt="Verdant.com" height="159"></a>
+        </div>
+        <ul class="root-middle">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+        <ul class="root-right">
+            <li><a class="contact-btn" href="contact.html">Contact Us</a></li>
+            <li></li>
+        </ul>
+    </nav>
+
+    <div class="dashboard-container">
+        <div class="map-column">
+            <div id="map"></div>
+        </div>
+
+        <div class="empty-column">
+            <div class="station-box">
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="state-input">Select State/UT:</label>
+                        <div class="autocomplete-wrapper">
+                            <input type="text" id="state-input" placeholder="Type a state... (e.g., Delhi)"
+                                autocomplete="off">
+                            <div id="dropdown-list" class="dropdown-content"></div>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label for="city-input">Select City (Optional):</label>
+                        <div class="autocomplete-wrapper">
+                            <input type="text" id="city-input" placeholder="First select a state..." autocomplete="off"
+                                disabled>
+                            <div id="city-dropdown-list" class="dropdown-content"></div>
+                        </div>
+                    </div>
+                </div>
+                <button id="go-btn">Locate</button>
+            </div>
+            <!-- Space reserved for future image upload -->
+        </div>
+    </div>
+    <script src="india-data.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
