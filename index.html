@@ -49,28 +49,40 @@
         <h2>Lorem ipsum dolor sit.</h2>
         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur, rem.</p>
         <p>Lorem ipsum dolor sit amet consectetur.</p>
-        <ul class="sl2">
-            <li class="a">
-                <div class="box-icon">logo</div>
-                <div class="box-title">heading</div>
-                <div class="box-desc">desc</div>
-            </li>
-            <li class="a">
-                <div class="box-icon">logo</div>
-                <div class="box-title">heading</div>
-                <div class="box-desc">desc</div>
-            </li>
-            <li class="a">
-                <div class="box-icon">logo</div>
-                <div class="box-title">heading</div>
-                <div class="box-desc">desc</div>
-            </li>
-            <li class="a">
-                <div class="box-icon">logo</div>
-                <div class="box-title">heading</div>
-                <div class="box-desc">desc</div>
-            </li>
-        </ul>
+        <!-- ------------------------------------- -->
+        <section class="benefits">
+            <div class="benefit">
+                <div class="icon"><img src="icons/high-frequency.svg" alt="High Frequency"></div>
+                <h3>High Frequency</h3>
+                <p>Near-daily in-season revisit rates powered by hundreds of satellites in space.</p>
+            </div>
+
+            <div class="benefit">
+                <div class="icon"><img src="icons/global-coverage.svg" alt="Global Coverage"></div>
+                <h3>Global Coverage</h3>
+                <p>Broad area monitoring of agricultural regions worldwide.</p>
+            </div>
+
+            <div class="benefit">
+                <div class="icon"><img src="icons/field-detail.svg" alt="Field-Level Detail"></div>
+                <h3>Field-Level Detail</h3>
+                <p>0.5 and 3–5 meter resolution satellite images.</p>
+            </div>
+
+            <div class="benefit">
+                <div class="icon"><img src="icons/api-platform.svg" alt="Accessible API Platform"></div>
+                <h3>Accessible API Platform</h3>
+                <p>Simple APIs for seamless integration into your existing workflow.</p>
+            </div>
+
+            <div class="benefit">
+                <div class="icon"><img src="icons/archive.svg" alt="Deep Historical Archive"></div>
+                <h3>Deep Historical Archive</h3>
+                <p>Over 1,300 images for every acre on earth.</p>
+            </div>
+        </section>
+
+        <!-- -------------------------------- -->
     </div>
     <!-- -----------------------this is the scroll feild ------------------------------>
     <section class="interactive-viewer" aria-label="Interactive satellite layer viewer">
@@ -81,7 +93,8 @@
                         <button class="story-item active" data-view="true-color">True Color</button>
                         <button class="story-item" data-view="vegetation-index">Vegetation Index</button>
                         <button class="story-item" data-view="soil-water-content">Soil Water Content</button>
-                        <button class="story-item" data-view="land-surface-temperature">Land Surface Temperature</button>
+                        <button class="story-item" data-view="land-surface-temperature">Land Surface
+                            Temperature</button>
                         <button class="story-item" data-view="crop-biomass">Crop Biomass</button>
                     </aside>
 
@@ -107,43 +120,53 @@
                                 <div class="chart-intro">
                                     <p class="chart-kicker">LAYER INTELLIGENCE</p>
                                     <h3>Biomass Forecast Mode</h3>
-                                    <p>The chart rail activates to compare the active season against historical crop biomass behavior from 2019-2024.</p>
+                                    <p>The chart rail activates to compare the active season against historical crop
+                                        biomass behavior from 2019-2024.</p>
                                 </div>
                                 <div class="chart-divider"></div>
                                 <div class="chart-head">
                                     <h3>Mean Crop Biomass • 2019-2025</h3>
                                     <span>Historical Range vs Active Season</span>
                                 </div>
-                                <svg viewBox="0 0 760 280" class="trend-chart" role="img" aria-label="Crop biomass trend from April to December">
-                                <line x1="76" y1="36" x2="76" y2="224" class="axis-line"></line>
-                                <line x1="76" y1="224" x2="724" y2="224" class="axis-line"></line>
-                                <line x1="76" y1="78" x2="724" y2="78" class="grid-line"></line>
-                                <line x1="76" y1="118" x2="724" y2="118" class="grid-line"></line>
-                                <line x1="76" y1="158" x2="724" y2="158" class="grid-line"></line>
-                                <line x1="76" y1="194" x2="724" y2="194" class="grid-line"></line>
+                                <svg viewBox="0 0 760 280" class="trend-chart" role="img"
+                                    aria-label="Crop biomass trend from April to December">
+                                    <line x1="76" y1="36" x2="76" y2="224" class="axis-line"></line>
+                                    <line x1="76" y1="224" x2="724" y2="224" class="axis-line"></line>
+                                    <line x1="76" y1="78" x2="724" y2="78" class="grid-line"></line>
+                                    <line x1="76" y1="118" x2="724" y2="118" class="grid-line"></line>
+                                    <line x1="76" y1="158" x2="724" y2="158" class="grid-line"></line>
+                                    <line x1="76" y1="194" x2="724" y2="194" class="grid-line"></line>
 
-                                <text x="34" y="40" class="axis-tick">1.0</text>
-                                <text x="34" y="82" class="axis-tick">0.8</text>
-                                <text x="34" y="122" class="axis-tick">0.6</text>
-                                <text x="34" y="162" class="axis-tick">0.4</text>
-                                <text x="34" y="198" class="axis-tick">0.2</text>
-                                <text x="34" y="228" class="axis-tick">0.0</text>
+                                    <text x="34" y="40" class="axis-tick">1.0</text>
+                                    <text x="34" y="82" class="axis-tick">0.8</text>
+                                    <text x="34" y="122" class="axis-tick">0.6</text>
+                                    <text x="34" y="162" class="axis-tick">0.4</text>
+                                    <text x="34" y="198" class="axis-tick">0.2</text>
+                                    <text x="34" y="228" class="axis-tick">0.0</text>
 
-                                <path class="history-line" d="M76 178 L157 166 L238 152 L319 142 L400 148 L481 156 L562 168 L643 180 L724 188"></path>
-                                <path class="history-line" d="M76 186 L157 174 L238 160 L319 148 L400 154 L481 164 L562 176 L643 186 L724 194"></path>
-                                <path class="history-line" d="M76 170 L157 158 L238 146 L319 138 L400 142 L481 150 L562 161 L643 172 L724 181"></path>
+                                    <path class="history-line"
+                                        d="M76 178 L157 166 L238 152 L319 142 L400 148 L481 156 L562 168 L643 180 L724 188">
+                                    </path>
+                                    <path class="history-line"
+                                        d="M76 186 L157 174 L238 160 L319 148 L400 154 L481 164 L562 176 L643 186 L724 194">
+                                    </path>
+                                    <path class="history-line"
+                                        d="M76 170 L157 158 L238 146 L319 138 L400 142 L481 150 L562 161 L643 172 L724 181">
+                                    </path>
 
-                                <path class="active-line" d="M76 188 L157 166 L238 124 L319 84 L400 78 L481 106 L562 138 L643 160 L724 172"></path>
+                                    <path class="active-line"
+                                        d="M76 188 L157 166 L238 124 L319 84 L400 78 L481 106 L562 138 L643 160 L724 172">
+                                    </path>
 
-                                <text x="70" y="252" class="axis-month">APR</text>
-                                <text x="151" y="252" class="axis-month">MAY</text>
-                                <text x="232" y="252" class="axis-month">JUN</text>
-                                <text x="313" y="252" class="axis-month">JUL</text>
-                                <text x="394" y="252" class="axis-month">AUG</text>
-                                <text x="475" y="252" class="axis-month">SEP</text>
-                                <text x="556" y="252" class="axis-month">OCT</text>
-                                <text x="637" y="252" class="axis-month">NOV</text>
-                                <text x="718" y="252" class="axis-month">DEC</text>
+                                    <text x="70" y="252" class="axis-month">APR</text>
+                                    <text x="151" y="252" class="axis-month">MAY</text>
+                                    <text x="232" y="252" class="axis-month">JUN</text>
+                                    <text x="313" y="252" class="axis-month">JUL</text>
+                                    <text x="394" y="252" class="axis-month">AUG</text>
+                                    <text x="475" y="252" class="axis-month">SEP</text>
+                                    <text x="556" y="252" class="axis-month">OCT</text>
+                                    <text x="637" y="252" class="axis-month">NOV</text>
+                                    <text x="718" y="252" class="axis-month">DEC</text>
                                 </svg>
                             </article>
                         </aside>
@@ -153,8 +176,106 @@
         </div>
     </section>
     <!-------------------- end of this ----------------------------------------------->
-    <p class="as">Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat, laboriosam? Voluptatibus sunt ab nisi nobis voluptatum adipisci laborum iure odit repudiandae eaque magni saepe, expedita quaerat illo molestias ratione necessitatibus quasi beatae neque rem?</p>
-    <script src="style.js" defer></script>
+    <hr class="second_divider">
+    <!-- ---------------------------------THIRD SECTION------------------------------ -->
+<div class="feature-wrapper">
+
+  <div class="feature">
+    <h2 class="feature_heading">Lorem ipsum dolor sit amet consectetur.</h2>
+    <h3 class="feature_subheading">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h3>
+    <p class="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat, laboriosam? Voluptatibus sunt
+      ab nisi nobis voluptatum adipisci laborum iure odit repudiandae eaque magni saepe, expedita quaerat illo
+      molestias ratione necessitatibus quasi beatae neque rem?</p>
+  </div>
+
+  <section class="optimization-box">
+    <div class="optimization-grid">
+      <div class="stage">
+        <div class="icon"><img src="icons/pre-season.svg" alt="Pre-Season"></div>
+        <h3>Pre-Season</h3>
+        <p>Plan and optimize planting decisions with historical satellite imagery and insights.</p>
+      </div>
+
+      <div class="stage">
+        <div class="icon"><img src="icons/in-season.svg" alt="In-Season"></div>
+        <h3>In-Season</h3>
+        <p>Monitor crop health, detect stress early, and adjust inputs for maximum yield.</p>
+      </div>
+
+      <div class="stage">
+        <div class="icon"><img src="icons/harvest.svg" alt="Harvest"></div>
+        <h3>Harvest</h3>
+        <p>Forecast yields, optimize harvest timing, and reduce losses with real-time data.</p>
+      </div>
+
+      <div class="stage">
+        <div class="icon"><img src="icons/post-season.svg" alt="Post-Season"></div>
+        <h3>Post-Season</h3>
+        <p>Analyze performance, refine strategies, and build long-term sustainability plans.</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!--------------------------CASE STUDY------------------------------------->
+<section class="case-study">
+  <div class="case-container">
+    <div class="case-image">
+      <img src="images/case-study.jpg" alt="Case Study Image">
+      <p class="case-caption">
+        Field-level soil moisture data for a farm in Nebraska, USA on July 13, 2025.
+      </p>
+    </div>
+
+    <div class="case-content">
+      <h3 class="case-title">Case Study: Manna Irrigation is Leveraging Planet Satellite Imagery to Improve Irrigation Intelligence</h3>
+      <p class="case-text">
+        As water becomes an increasingly precious commodity, we must change the way we use it — particularly within agriculture. Using Planet imagery, Manna Irrigation provides growers with irrigation recommendations, crop monitoring maps, and irrigation planning tools.
+      </p>
+      <a href="#" class="case-link">Learn More</a>
+    </div>
+  </div>
+</section>
+
+<!-------------------------------------------------------------------------->
+
+<!-- ------------------------ENDING------------------------------------- -->
+ <section class="planet-products">
+  <div class="product-image">
+    <img src="images/planet-devices.jpg" alt="Planet Devices">
+  </div>
+
+  <div class="product-grid">
+    <div class="product-item">
+      <h3 class="product-title">PLANET MONITORING</h3>
+      <p class="product-text">High frequency, global coverage</p>
+      <a href="#" class="product-link">Learn More →</a>
+    </div>
+
+    <div class="product-item">
+      <h3 class="product-title">PLANET TASKING</h3>
+      <p class="product-text">On-demand, high-resolution images</p>
+      <a href="#" class="product-link">Learn More →</a>
+    </div>
+
+    <div class="product-item">
+      <h3 class="product-title">CROP BIOMASS</h3>
+      <p class="product-text">Cloud-free daily biomass estimations</p>
+      <a href="#" class="product-link">Learn More →</a>
+    </div>
+
+    <div class="product-item">
+      <h3 class="product-title">SOIL WATER CONTENT</h3>
+      <p class="product-text">High-frequency soil moisture estimations</p>
+      <a href="#" class="product-link">Learn More →</a>
+    </div>
+  </div>
+</section>
+
+ <!-- ------------------------------------------------------------------- -->
+
+<script src="style.js" defer></script>
 </body>
 
 </html>

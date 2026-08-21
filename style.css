@@ -198,7 +198,7 @@ body {
     background-color: #fefefe; 
     padding: 60px 40px;
     border-radius: 16px 16px 0 0; /* Rounds only the top-left and top-right corners */
-    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.15); /* Adds a subtle shadow on the top edges */
+    /* box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.15); Adds a subtle shadow on the top edges */
 }
 .second .head{
     font-size: 2rem;
@@ -218,69 +218,68 @@ body {
     width: min(70%, 760px);
     text-align: center;
 }
-.sl2{
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    width: 100%;
-    margin-top: 32px;
-    list-style: none;
-    background-color: #f4f8fa;
-    border: 1px solid #d9e4ea;
-    border-radius: 16px;
-    overflow: hidden;
-    min-height: 230px;
+/* ---------------------------------------------------------- */
+.benefits {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  background: #f5fafc;
+  border-radius: 12px;
+  padding: 40px 50px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  flex-wrap: wrap;
 }
-.a{
-    position: relative;
-    display: flex;
+
+.benefit {
+  flex: 1;
+  min-width: 220px;
+  text-align: center;
+  padding: 25px;
+  border-right: 1px solid #dce7eb;
+}
+
+.benefit:last-child {
+  border-right: none;
+}
+
+.icon img {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 15px;
+}
+
+.benefit h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #003f5c;
+  margin-bottom: 12px;
+}
+
+.benefit p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .benefits {
     flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    min-height: 230px;
-    padding: 32px 20px;
-    gap: 10px;
+    padding: 20px;
+  }
+
+  .benefit {
+    border-right: none;
+    border-bottom: 1px solid #dce7eb;
+  }
+
+  .benefit:last-child {
+    border-bottom: none;
+  }
 }
 
-.a:not(:last-child)::after {
-    content: "";
-    position: absolute;
-    top: 18px;
-    bottom: 18px;
-    right: 0;
-    width: 1px;
-    background: linear-gradient(to bottom, rgba(217, 228, 234, 0), rgba(217, 228, 234, 0.95) 50%, rgba(217, 228, 234, 0));
-    box-shadow: 0 0 10px rgba(217, 228, 234, 0.35);
-    pointer-events: none;
-}
 
-.box-icon {
-    font-size: 1.25rem;
-    color: #00a9ca;
-    font-weight: bold;
-}
-
-.box-title {
-    color: rgb(84, 84, 84);
-    font-size: 1.22rem;
-    font-weight: bold;
-}
-
-.box-desc {
-    color: rgb(94, 94, 94);
-    font-size: 1.02rem;
-    line-height: 1.55;
-    max-width: 18ch;
-}
-
-.as {
-    color: rgb(94, 94, 94);
-    font-size: 1.45rem;
-    width: min(70%, 760px);
-    margin: 48px auto;
-    text-align: center;
-}
-
+/* ---------------------------------------------------------------- */
 /*----------------------------------- the feild -----------------------------------*/
 .interactive-viewer {
     width: min(92%, 1080px);
@@ -367,7 +366,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-
+    
     min-height: clamp(420px, 47vw, 650px);
 }
 
@@ -650,7 +649,296 @@ body {
     stroke-dashoffset: 0;
     transition: all 0.5s ease;
 }
+/* ------------------------------------the end------------------------------------- */
+.second_divider
+ {
+    width: 70%;
+    border: none;
+    height: 1px;
+    background-color: rgb(0 0 0 / 10%);
+    margin: 28px auto 0;
+}
 
+/* ---------------------------------------THIRD SECTION------------------------------- */
+/* Feature section */
+.feature {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  width: 55%;
+  margin: 28px auto;
+}
+
+.feature_heading {
+  font-size: 36px;
+  color: #000000bf;
+  margin-bottom: 15px;
+  font-weight: 800;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.feature_subheading {
+  font-size: 30px;
+  letter-spacing: 1px;
+  word-spacing: 2px;
+  font-weight: 100;
+  width: 100%;
+  color: #00000091;
+  margin-bottom: 30px;
+}
+
+.feature .para {
+  font-size: 20px;
+  color: #00000071;
+  line-height: 1.6;
+}
+
+.optimization-box {
+  background: #ffffff;          /* white background, not blue */
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);  /* subtle shadow */
+  width: 75%;                   /* constrain width */
+  max-width: 1200px;            /* prevent stretching too wide */
+  margin: 40px auto;            /* center horizontally */
+}
+
+
+.optimization-grid {
+  display: flex;                
+  flex-direction: row;           
+  justify-content: space-between;
+  align-items: stretch;
+}
+
+.stage {
+  flex: 1;                       
+  min-width: 220px;
+  text-align: center;
+  padding: 25px;
+  border-right: 1px solid #dce7eb;
+}
+
+.stage:last-child {
+  border-right: none;
+}
+
+.icon img {
+  width: 56px;
+  height: 56px;
+  margin-bottom: 15px;
+}
+
+.stage h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #003f5c;
+  margin-bottom: 12px;
+}
+
+.stage p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Responsive layout for mobile */
+@media (max-width: 768px) {
+  .optimization-grid {
+    flex-direction: column;      
+    align-items: center;
+  }
+
+  .stage {
+    border-right: none;
+    border-bottom: 1px solid #dce7eb;
+    margin-bottom: 30px;
+  }
+
+  .stage:last-child {
+    border-bottom: none;
+  }
+
+  .optimization-box {
+    width: 95%;   /* narrower on mobile */
+    padding: 30px;
+  }
+}
+
+/*-----------------------------------CASE STUDY PART-------------------- */
+.case-study {
+  display: flex;
+  justify-content: center;
+  margin: 60px 0;
+}
+
+.case-container {
+  display: flex;
+  align-items: flex-start;
+  background: #ffffff;                 /* pure white background */
+  border: none;                        /* remove any border */
+  border-radius: 12px;
+  /* box-shadow: 0 4px 12px rgba(0,0,0,0.1);  */
+  width: 80%;
+  max-width: 1100px;
+  margin: 60px auto;                   /* center horizontally */
+  padding: 40px;
+  gap: 40px;                           /* space between image and text */
+}
+
+
+.case-image {
+  flex: 1;
+  text-align: center;
+}
+
+.case-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+}
+
+.case-caption {
+  font-size: 14px;
+  color: #555;
+  margin-top: 10px;
+}
+
+.case-content {
+  flex: 1;
+  text-align: left;
+}
+
+.case-title {
+  font-size: 29px;
+  font-weight: 700;
+  color: #003f5c;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.case-text {
+  font-size: 22px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.case-link {
+  font-size: 16px;
+  font-weight: 600;
+  color: #007b8a;
+  text-decoration: underline;
+}
+
+.case-link:hover {
+  color: #005f6b;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .case-container {
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .case-image, .case-content {
+    width: 100%;
+  }
+}
+/* -------------------------------------------------------ENDING------------------------------------------- */
+.planet-products {
+  text-align: center;
+  background-color: #ffffff;
+  padding: 60px 0;
+}
+
+.product-image img {
+  width: 70%;
+  max-width: 1000px;
+  height: auto;
+  display: block;
+  margin: 0 auto 50px auto;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  width: 80%;
+  max-width: 1200px;
+  margin: 0 auto;
+  border-top: 1px solid #e0e0e0;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 30px 0;
+}
+
+.product-item {
+  flex: 1;
+  text-align: center;
+  padding: 0 20px;
+  border-right: 1px solid #e0e0e0;
+}
+
+.product-item:last-child {
+  border-right: none;
+}
+
+.product-title {
+  font-size: 19px;
+  font-weight: 700;
+  color: #003f5c;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.product-text {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.product-link {
+  font-size: 15px;
+  font-weight: 600;
+  color: #007b8a;
+  text-decoration: none;
+}
+
+.product-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .product-grid {
+    flex-direction: column;
+    border-top: none;
+    border-bottom: none;
+  }
+
+  .product-item {
+    border-right: none;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+  }
+
+  .product-item:last-child {
+    border-bottom: none;
+  }
+
+  .product-image img {
+    width: 90%;
+  }
+}
+
+/* ------------------------------------MEDIIA QUERIES----------------------------------- */
 @keyframes drawPath {
     from {
         stroke-dashoffset: 1100;
@@ -661,7 +949,8 @@ body {
         opacity: 1;
     }
 }
-/* ------------------------------------the end------------------------------------- */
+
+
 
 /* Tablet and below (768px) */
 @media (max-width: 768px) {
