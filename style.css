@@ -160,7 +160,9 @@ body {
     font-family: 'Bree Serif', Serif;
 }
 
-
+.prototype{
+    font-size: 18px;
+}
 /*second section*/
 .divider {
     width: 40%;
@@ -933,6 +935,7 @@ body {
     text-decoration: underline;
 }
 
+
 /* Responsive layout */
 @media (max-width: 768px) {
     .product-grid {
@@ -998,12 +1001,12 @@ body {
     }
 
     .h-primary {
-        font-size: 2.8rem;
+        font-size: 2rem;
         margin-bottom: 15px;
     }
 
     .main-root-content p {
-        font-size: 1.2rem;
+        font-size: 1rem;
     }
 
     .mainstart {

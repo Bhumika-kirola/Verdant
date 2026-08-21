@@ -5,6 +5,24 @@
     padding: 0;
 }
 
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: 'Bree Serif', serif;
+  color: rgb(45, 44, 44);
+  background-image: url("assets/img/bg2.png"); /* your wavy green image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(rgba(255, 255, 255, 0.05), rgba(0, 0, 0, 0.15));
+  z-index: -1;
+}
 /* Basic page reset */
 body {
     margin: 0;
@@ -28,15 +46,8 @@ body {
 
 /* Greenish grassland theme overlay */
 .dashboard-container::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    background-image: linear-gradient(rgba(244, 248, 250, 0.92), rgba(244, 248, 250, 0.92)), url("assets/img/bg.avif");
-    background-size: cover;
-    background-position: center;
-    z-index: -1;
+    content: none;
+    display: none;
 }
 
 .map-column {
@@ -230,3 +241,11 @@ body {
         gap: 15px !important;
     }
 }
+
+
+
+
+
+
+
+
