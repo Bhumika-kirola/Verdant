@@ -1,20 +1,99 @@
+// ===============================
+// MAP INITIALIZATION
+// ===============================
 
+// Carto Light (default clean basemap)
+var cartoLight = L.tileLayer(
+  'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
+  {
+    attribution:
+      '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/">CARTO</a>',
+    subdomains: 'abcd',
+    maxZoom: 19
+  }
+);
 
+// Esri World Imagery (satellite basemap)
+var esriImagery = L.tileLayer(
+  'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+  {
+    attribution:
+      'Tiles © Esri — Source: Esri, USDA, USGS, GeoEye, IGN, and the GIS User Community'
+  }
+);
 
+// Example overlays (replace with your real data sources)
+var cropTypeLayer = L.tileLayer.wms("https://your-geoserver-url/geoserver/wms", {
+    layers: 'workspace:crop_type',
+    format: 'image/png',
+    transparent: true,
+    attribution: "Crop Type Data"
+});
 
+var stressMapLayer = L.tileLayer.wms("https://your-geoserver-url/geoserver/wms", {
+    layers: 'workspace:stress_map',
+    format: 'image/png',
+    transparent: true,
+    attribution: "Stress Map Data"
+});
 
-// Initialize map centered exactly on India coordinates
-const map = L.map('map').setView([20.5937, 78.9629], 5);
+var irrigationLayer = L.tileLayer.wms("https://your-geoserver-url/geoserver/wms", {
+    layers: 'workspace:irrigation_advisory',
+    format: 'image/png',
+    transparent: true,
+    attribution: "Irrigation Advisory Data"
+});
 
-// Add standard OpenStreetMap layer
-L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 18,
-    attribution: '© OpenStreetMap contributors'
-}).addTo(map);
+// Initialize map centered on India with satellite imagery + TimeDimension
+const map = L.map('map', {
+  center: [20.5937, 78.9629], // India center
+  zoom: 5,
+  layers: [esriImagery], // default layer is satellite
+  timeDimension: true,
+  timeDimensionControl: true,
+  timeDimensionOptions: {
+    timeInterval: "2026-01-01/2026-12-31", // example range
+    period: "P1M" // step = 1 month
+  }
+});
+
+// Layer toggle control
+var baseMaps = {
+  "Carto Light": cartoLight,
+  "Esri Imagery": esriImagery
+};
+
+var overlayMaps = {
+  "Crop Type": cropTypeLayer,
+  "Stress Map": stressMapLayer,
+  "Irrigation Advisory": irrigationLayer
+};
+
+L.control.layers(baseMaps, overlayMaps).addTo(map);
 
 let currentHighlightLayer = null;
 
-// Handle the "Go" button action
+// ===============================
+// LEGEND CONTROL
+// ===============================
+
+var legend = L.control({ position: 'bottomright' });
+
+legend.onAdd = function (map) {
+    var div = L.DomUtil.create('div', 'info legend');
+    div.innerHTML += "<b>Crop Health</b><br />";
+    div.innerHTML += '<i style="background: #65c969"></i> Healthy<br />';
+    div.innerHTML += '<i style="background: #e8da5e"></i> Moderate<br />';
+    div.innerHTML += '<i style="background: #f95d6a"></i> Stressed<br />';
+    return div;
+};
+
+legend.addTo(map);
+
+// ===============================
+// STATE HIGHLIGHT (Go button)
+// ===============================
+
 document.getElementById('go-btn').addEventListener('click', () => {
     const typedState = document.getElementById('state-input').value.trim().toLowerCase();
 
@@ -23,25 +102,42 @@ document.getElementById('go-btn').addEventListener('click', () => {
         return;
     }
 
-    // Clear old highlights
     if (currentHighlightLayer) {
         map.removeLayer(currentHighlightLayer);
     }
 
-    // Draw the new state highlight boundary
     currentHighlightLayer = L.geoJSON(indiaStatesData, {
         filter: function(feature) {
             return feature.properties.NAME_1.toLowerCase() === typedState;
         },
         style: {
-            color: '#ff3333',     // Red outline boundary color
+            color: '#ff3333',
             weight: 3,
-            fillColor: '#ff6666', // Shaded inside fill color
+            fillColor: '#ff6666',
             fillOpacity: 0.4
         }
     }).addTo(map);
 });
 
+
+// ===============================
+// TIME DIMENSION LAYER (NDVI)
+// ===============================
+
+var ndviLayer = L.tileLayer.wms("https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi", {
+    layers: "MODIS_Terra_NDVI_16Day",
+    format: "image/png",
+    transparent: true,
+    time: "" // TimeDimension will inject the date
+});
+
+var tdNdviLayer = L.timeDimension.layer.wms(ndviLayer, {
+    updateTimeDimension: true,
+    requestTimeFromCapabilities: true
+});
+
+tdNdviLayer.addTo(map);
+// ---------------------------------------------------have to add the time --------------------------------------------------------------
 
 /* ==========================================================================
    DEPENDENT STATE & CITY DROPDOWN SYSTEM
