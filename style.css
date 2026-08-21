@@ -47,7 +47,7 @@ body {
 }
 
 .root-nav ul li {
-    font-size: 2.5 rem;
+    font-size: 1rem;
 }
 
 .root-middle li a {
@@ -325,7 +325,7 @@ body {
     gap: 14px;
     padding-left: 0;
     padding-right: 6px;
-    margin-left: 10px;
+    margin-left: -200px;
     transition: opacity 0.3s ease, transform 0.3s ease;
 }
 
@@ -335,7 +335,7 @@ body {
     background: transparent;
     text-align: left;
     font-family: "Segoe UI", Arial, sans-serif;
-    font-size: 1.3rem;
+    font-size: 1.8rem;
     font-weight: 700;
     line-height: 1.12;
     color: #d7dce3;
@@ -353,12 +353,12 @@ body {
 }
 
 .story-item.past {
-    opacity: 0.2;
-    transform: translateY(-10px);
+    opacity: 0;
+    transform: translateY(-50px);
 }
 
 .story-item.future {
-    opacity: 0.34;
+    opacity: 0;
     transform: translateY(10px);
 }
 
@@ -367,6 +367,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
+
     min-height: clamp(420px, 47vw, 650px);
 }
 
@@ -378,7 +379,7 @@ body {
 }
 
 .interactive-viewer.biomass-active .viewer-card {
-    transform: translateX(-96px);
+    transform: translateX(-300px);
 }
 
 .interactive-viewer.biomass-active .layer-story {
@@ -394,6 +395,7 @@ body {
     aspect-ratio: 1 / 1;
     background: #121c26;
     border: 1px solid rgba(255, 255, 255, 0.06);
+    transform: translateX(-100px);
 }
 
 .satellite-screen::after {

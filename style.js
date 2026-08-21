@@ -61,7 +61,7 @@ function initializeSatelliteViewer() {
 			rangeClass: "ndvi"
 		},
 		"soil-water-content": {
-			image: "assets/img/bg.avif",
+			image: "assets/logo/soilwatercontent.png",
 			badge: "20M DATA",
 			label: "Soil Water Content",
 			viewClass: "view-soil-water-content",
@@ -70,7 +70,7 @@ function initializeSatelliteViewer() {
 			rangeClass: "soil"
 		},
 		"land-surface-temperature": {
-			image: "assets/img/bg.avif",
+			image: "assets/img/2.avif",
 			badge: "20M DATA",
 			label: "Land Surface Temperature",
 			viewClass: "view-land-surface-temperature",
