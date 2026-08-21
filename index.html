@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/img/fevicon.png" type="image/png">
+    <title>agriculture|Verdant.com</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhai|Bree+Serif&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="root-nav">
+        <div class="logo">
+            <a href="index.html"><img src="assets/img/logo (2).png" alt="Verdant.com" height="159"></a>
+        </div>
+        <ul class="root-middle">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blog.html">Blog</a></li>
+        </ul>
+        <ul class="root-right">
+            <li><a class="contact-btn" href="contact.html">Contact Us</a></li>
+            <li></li>
+        </ul>
+    </nav>
+
+    <div class="main-root-content">
+        <h1 class="h-primary">Lorem ipsum dolor</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur, rem.</p>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+        <button class="mainstart">Get Started</button>
+        <hr class="divider">
+        <div class="suplogo">
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+            <ul class="sl">
+                <li>logo</li>
+                <li>logo</li>
+                <li>logo</li>
+                <li>logo</li>
+            </ul>
+        </div>
+    </div>
+    <div class="second">
+        <p class="head">Lorem ipsum dolor sit amet.</p>
+        <h2>Lorem ipsum dolor sit.</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur, rem.</p>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+        <ul class="sl2">
+            <li class="a">
+                <div class="box-icon">logo</div>
+                <div class="box-title">heading</div>
+                <div class="box-desc">desc</div>
+            </li>
+            <li class="a">
+                <div class="box-icon">logo</div>
+                <div class="box-title">heading</div>
+                <div class="box-desc">desc</div>
+            </li>
+            <li class="a">
+                <div class="box-icon">logo</div>
+                <div class="box-title">heading</div>
+                <div class="box-desc">desc</div>
+            </li>
+            <li class="a">
+                <div class="box-icon">logo</div>
+                <div class="box-title">heading</div>
+                <div class="box-desc">desc</div>
+            </li>
+        </ul>
+    </div>
+    <!-- -----------------------this is the scroll feild ------------------------------>
+    <section class="interactive-viewer" aria-label="Interactive satellite layer viewer">
+        <div class="viewer-scroll-track">
+            <div class="viewer-sticky">
+                <div class="viewer-layout">
+                    <aside class="layer-story" aria-label="Layer progression">
+                        <button class="story-item active" data-view="true-color">True Color</button>
+                        <button class="story-item" data-view="vegetation-index">Vegetation Index</button>
+                        <button class="story-item" data-view="soil-water-content">Soil Water Content</button>
+                        <button class="story-item" data-view="land-surface-temperature">Land Surface Temperature</button>
+                        <button class="story-item" data-view="crop-biomass">Crop Biomass</button>
+                    </aside>
+
+                    <div class="viewer-stage">
+                        <div class="viewer-card">
+                            <div id="satellite-screen" class="satellite-screen view-true-color">
+                                <img id="layer-image" src="assets/img/2.avif" alt="Satellite farmland layer">
+
+                                <div class="layer-legend" aria-label="Active layer legend">
+                                    <span id="resolution-badge" class="resolution-badge">3M DATA</span>
+                                    <p id="layer-label" class="layer-label">PlanetScope (RGB)</p>
+                                    <div id="legend-range" class="legend-range">
+                                        <span id="legend-min"></span>
+                                        <span id="legend-scale" class="legend-scale"></span>
+                                        <span id="legend-max"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <aside class="insight-rail" aria-live="polite">
+                            <article class="chart-panel" aria-label="Mean Crop Biomass panel">
+                                <div class="chart-intro">
+                                    <p class="chart-kicker">LAYER INTELLIGENCE</p>
+                                    <h3>Biomass Forecast Mode</h3>
+                                    <p>The chart rail activates to compare the active season against historical crop biomass behavior from 2019-2024.</p>
+                                </div>
+                                <div class="chart-divider"></div>
+                                <div class="chart-head">
+                                    <h3>Mean Crop Biomass • 2019-2025</h3>
+                                    <span>Historical Range vs Active Season</span>
+                                </div>
+                                <svg viewBox="0 0 760 280" class="trend-chart" role="img" aria-label="Crop biomass trend from April to December">
+                                <line x1="76" y1="36" x2="76" y2="224" class="axis-line"></line>
+                                <line x1="76" y1="224" x2="724" y2="224" class="axis-line"></line>
+                                <line x1="76" y1="78" x2="724" y2="78" class="grid-line"></line>
+                                <line x1="76" y1="118" x2="724" y2="118" class="grid-line"></line>
+                                <line x1="76" y1="158" x2="724" y2="158" class="grid-line"></line>
+                                <line x1="76" y1="194" x2="724" y2="194" class="grid-line"></line>
+
+                                <text x="34" y="40" class="axis-tick">1.0</text>
+                                <text x="34" y="82" class="axis-tick">0.8</text>
+                                <text x="34" y="122" class="axis-tick">0.6</text>
+                                <text x="34" y="162" class="axis-tick">0.4</text>
+                                <text x="34" y="198" class="axis-tick">0.2</text>
+                                <text x="34" y="228" class="axis-tick">0.0</text>
+
+                                <path class="history-line" d="M76 178 L157 166 L238 152 L319 142 L400 148 L481 156 L562 168 L643 180 L724 188"></path>
+                                <path class="history-line" d="M76 186 L157 174 L238 160 L319 148 L400 154 L481 164 L562 176 L643 186 L724 194"></path>
+                                <path class="history-line" d="M76 170 L157 158 L238 146 L319 138 L400 142 L481 150 L562 161 L643 172 L724 181"></path>
+
+                                <path class="active-line" d="M76 188 L157 166 L238 124 L319 84 L400 78 L481 106 L562 138 L643 160 L724 172"></path>
+
+                                <text x="70" y="252" class="axis-month">APR</text>
+                                <text x="151" y="252" class="axis-month">MAY</text>
+                                <text x="232" y="252" class="axis-month">JUN</text>
+                                <text x="313" y="252" class="axis-month">JUL</text>
+                                <text x="394" y="252" class="axis-month">AUG</text>
+                                <text x="475" y="252" class="axis-month">SEP</text>
+                                <text x="556" y="252" class="axis-month">OCT</text>
+                                <text x="637" y="252" class="axis-month">NOV</text>
+                                <text x="718" y="252" class="axis-month">DEC</text>
+                                </svg>
+                            </article>
+                        </aside>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-------------------- end of this ----------------------------------------------->
+    <p class="as">Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat, laboriosam? Voluptatibus sunt ab nisi nobis voluptatum adipisci laborum iure odit repudiandae eaque magni saepe, expedita quaerat illo molestias ratione necessitatibus quasi beatae neque rem?</p>
+    <script src="style.js" defer></script>
+</body>
+
+</html>

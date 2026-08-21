@@ -1,0 +1,232 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Basic page reset */
+body {
+    margin: 0;
+    font-family: 'Bree Serif', serif;
+    background-color: #f4f8fa;
+    color: rgb(45, 44, 44);
+}
+
+.dashboard-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;   /* Stacks map and box vertically */
+    align-items: flex-start;  /* Aligns both tightly to the left side */
+    justify-content: flex-start;
+    gap: 40px;                /* Keeps your original professional gap */
+    padding: 60px 8%;
+    min-height: calc(100vh - 159px);
+    box-sizing: border-box;
+    z-index: 1;
+}
+
+/* Greenish grassland theme overlay */
+.dashboard-container::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(rgba(244, 248, 250, 0.92), rgba(244, 248, 250, 0.92)), url("assets/img/bg.avif");
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.map-column {
+    /* Calculates the exact width the map used to have in the row layout */
+    width: calc(100% * (1.3 / 2.3)); 
+    display: flex;
+    flex-direction: column;
+}
+
+.empty-column {
+    /* Matches the exact width of the map so they line up perfectly on the left */
+    width: calc(100% * (1.3 / 2.3)); 
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+#map {
+    width: 100%;
+    height: 550px;            /* Keeps your exact original proportional height */
+    border-radius: 16px;
+    border: 4px solid #ffffff;/* Clean white borderline */
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08); 
+}
+
+/* Station input box professional styling */
+.station-box {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    box-sizing: border-box;
+    color: #4a4a4a;
+}
+
+.station-box h2 {
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+    color: #00829B;
+    font-family: 'Bree Serif', serif;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px;
+    background-color: #f9fbfc;
+    border: 2px solid #eef2f4;
+    color: #4a4a4a;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #00a9ca;
+}
+
+#go-btn {
+    background-color: #00829B;
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    transition: 0.3s ease;
+    font-family: 'Bree Serif', serif;
+}
+
+#go-btn:hover {
+    background-color: #00a9ca;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 169, 202, 0.3);
+}
+
+/* Container to keep dropdown anchored right below the input */
+.autocomplete-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+/* The Dropdown box styling matching your UI */
+.dropdown-content {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #ffffff;
+    border: 2px solid #eef2f4;
+    border-top: none;
+    border-radius: 0 0 8px 8px;
+    max-height: 220px;
+    overflow-y: auto;
+    display: none; /* Hidden by default */
+    z-index: 1000; /* Ensures it stays above the Leaflet map controls */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Individual list items */
+.dropdown-item {
+    padding: 12px 14px;
+    cursor: pointer;
+    font-size: 1.05rem;
+    color: #4a4a4a;
+    transition: background-color 0.2s ease;
+}
+
+/* Hovering OR selecting an item using arrow keys/Tab */
+.dropdown-item:hover, .dropdown-item.active {
+    background-color: #00829B; /* Matches your professional theme */
+    color: #ffffff;
+    outline: none;
+}
+
+
+
+
+/* ==========================================================================
+   HORIZONTAL ROW LAYOUT FOR FIELDS + DROPDOWNS
+   ========================================================================== */
+
+/* 1. Forces the input groups to stand side-by-side horizontally */
+.form-row {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 20px !important;       /* Space between State field and City field */
+    width: 100% !important;
+    box-sizing: border-box;
+}
+
+/* 2. Tells each input group to split the row width equally (50% / 50%) */
+.form-row .input-group {
+    flex: 1 !important;
+}
+
+/* 3. Dropdown absolute positioning layout wrapper rules */
+.autocomplete-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+/* 4. Dropdown menus display settings */
+.dropdown-content {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #ffffff;
+    border: 2px solid #eef2f4;
+    border-top: none;
+    border-radius: 0 0 8px 8px;
+    max-height: 200px;
+    overflow-y: auto;
+    display: none; 
+    z-index: 1000; /* Stays clean on top of Leaflet map layers */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* 5. Dropdown individual list items formatting */
+.dropdown-item {
+    padding: 12px 14px;
+    cursor: pointer;
+    font-size: 1.05rem;
+    color: #4a4a4a;
+    transition: background-color 0.15s ease;
+}
+
+/* 6. Keyboard navigation matching highlight colors */
+.dropdown-item:hover, .dropdown-item.active {
+    background-color: #00829B; /* Theme brand color matching your box header */
+    color: #ffffff;
+    outline: none;
+}
+
+/* 7. Mobile responsive layout safety net */
+@media (max-width: 650px) {
+    .form-row {
+        flex-direction: column !important; /* Stack vertically if the screen gets too tight */
+        gap: 15px !important;
+    }
+}

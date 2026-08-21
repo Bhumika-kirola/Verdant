@@ -1,0 +1,967 @@
+/*css reset*/
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+    line-height: 1.5;
+    letter-spacing: 0.01em;
+    text-rendering: optimizeLegibility;
+}
+
+/*root navigation*/
+.root-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    font-family: 'Baloo Bhai', cursive;
+
+}
+
+.logo {
+    margin: -1px 0px
+}
+
+.logo img {
+    height: 159px;
+    margin: -39px -1px;
+}
+
+.root-middle {
+    display: flex;
+    list-style: none;
+}
+
+.root-right {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+.root-nav ul li {
+    font-size: 2.5 rem;
+}
+
+.root-middle li a {
+    padding: 34px 30px;
+    color: white;
+    display: block;
+    text-decoration: none;
+}
+
+.root-middle li a:hover {
+    background-color: #041c01;
+    transition: 0.3s;
+}
+
+.contact-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #00a9ca;
+    border-radius: 20px;       
+    padding: 8px 16px;
+    margin-right: 10px;       
+    transition: 0.3s ease;
+    background-color: transparent;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.contact-btn:hover {
+    background-color: #00a9ca;
+    color: #ffffff;            
+}
+
+/* Typography rhythm */
+.root-middle li a,
+.contact-btn,
+.second .head {
+    letter-spacing: 0.03em;
+}
+
+.h-primary,
+.second h2 {
+    letter-spacing: 0.025em;
+    line-height: 1.25;
+}
+
+.main-root-content p,
+.second p {
+    letter-spacing: 0.015em;
+    line-height: 1.6;
+}
+
+/*main content*/
+.main-root-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 95vh;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 200px 40px;
+    overflow: hidden;
+}
+
+.main-root-content::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("assets/img/bg.avif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+.main-root-content h1 {
+    color: white;
+    text-align: center;
+    font-family: 'Bree Serif', Serif;
+
+}
+
+.main-root-content p {
+    color: white;
+    text-align: center;
+    font-size: 1.65rem;
+    font-family: 'Bree Serif', Serif;
+}
+
+.h-primary {
+    font-size: 4.2rem;
+    margin-bottom: 20px;
+    font-family: 'Bree Serif', Serif;
+}
+
+.mainstart {
+    background-color: #00829B;
+    color: #FFFFFF;
+    padding: 12px 24px;
+    margin-top: 24px;
+    margin: 24px 40px;
+    border:none;
+    font-weight:bold;
+    font-size: 1.25rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Bree Serif', Serif;
+}
+
+
+/*second section*/
+.divider {
+    width: 40%;
+    border: none;              
+    height: 3px;               
+    background-color: rgba(255, 255, 255, 0.35); 
+    margin: 28px auto 0;
+} 
+
+.suplogo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 48px 200px 24px;
+    color: white;
+    font-size: 1.45rem;
+}
+
+.sl li{
+    list-style: none;
+}
+
+
+.second {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: min(94%, 1180px);
+    margin: -120px auto 0; 
+    position: relative;     
+    z-index: 10;           
+    /* Box presentation styles */
+    background-color: #fefefe; 
+    padding: 60px 40px;
+    border-radius: 16px 16px 0 0; /* Rounds only the top-left and top-right corners */
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.15); /* Adds a subtle shadow on the top edges */
+}
+.second .head{
+    font-size: 2rem;
+    color: #00a9ca;
+    font-weight: bold;
+}
+.second h2{
+    color: rgb(84, 84, 84);
+    font-size: 3.35rem;
+}
+.second h2 + p{
+    margin-top: 18px;
+}
+.second p{
+    color: rgb(94, 94, 94);
+    font-size: 1.45rem;
+    width: min(70%, 760px);
+    text-align: center;
+}
+.sl2{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    width: 100%;
+    margin-top: 32px;
+    list-style: none;
+    background-color: #f4f8fa;
+    border: 1px solid #d9e4ea;
+    border-radius: 16px;
+    overflow: hidden;
+    min-height: 230px;
+}
+.a{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 230px;
+    padding: 32px 20px;
+    gap: 10px;
+}
+
+.a:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 18px;
+    bottom: 18px;
+    right: 0;
+    width: 1px;
+    background: linear-gradient(to bottom, rgba(217, 228, 234, 0), rgba(217, 228, 234, 0.95) 50%, rgba(217, 228, 234, 0));
+    box-shadow: 0 0 10px rgba(217, 228, 234, 0.35);
+    pointer-events: none;
+}
+
+.box-icon {
+    font-size: 1.25rem;
+    color: #00a9ca;
+    font-weight: bold;
+}
+
+.box-title {
+    color: rgb(84, 84, 84);
+    font-size: 1.22rem;
+    font-weight: bold;
+}
+
+.box-desc {
+    color: rgb(94, 94, 94);
+    font-size: 1.02rem;
+    line-height: 1.55;
+    max-width: 18ch;
+}
+
+.as {
+    color: rgb(94, 94, 94);
+    font-size: 1.45rem;
+    width: min(70%, 760px);
+    margin: 48px auto;
+    text-align: center;
+}
+
+/*----------------------------------- the feild -----------------------------------*/
+.interactive-viewer {
+    width: min(92%, 1080px);
+    margin: 52px auto;
+    font-family: 'Bree Serif', Serif;
+    padding: 0;
+}
+
+.viewer-scroll-track {
+    position: relative;
+    height: 300vh;
+}
+
+.viewer-sticky {
+    position: sticky;
+    top: 100px;
+    min-height: calc(100vh - 120px);
+    display: flex;
+    align-items: center;
+}
+
+.viewer-layout {
+    display: grid;
+    grid-template-columns: minmax(280px, 0.48fr) minmax(0, 1fr);
+    gap: 18px;
+    align-items: center;
+    width: 100%;
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.interactive-viewer.in-view .viewer-layout {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.layer-story {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 14px;
+    padding-left: 0;
+    padding-right: 6px;
+    margin-left: 10px;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.story-item {
+    appearance: none;
+    border: none;
+    background: transparent;
+    text-align: left;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    line-height: 1.12;
+    color: #d7dce3;
+    letter-spacing: 0.2px;
+    cursor: pointer;
+    opacity: 0.46;
+    transform: translateY(12px);
+    transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.story-item.active {
+    color: #1f2a37;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.story-item.past {
+    opacity: 0.2;
+    transform: translateY(-10px);
+}
+
+.story-item.future {
+    opacity: 0.34;
+    transform: translateY(10px);
+}
+
+.viewer-stage {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: clamp(420px, 47vw, 650px);
+}
+
+.viewer-card {
+    position: relative;
+    width: min(100%, 640px);
+    z-index: 2;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.interactive-viewer.biomass-active .viewer-card {
+    transform: translateX(-96px);
+}
+
+.interactive-viewer.biomass-active .layer-story {
+    opacity: 0;
+    transform: translateX(-24px);
+    pointer-events: none;
+}
+
+.satellite-screen {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+    aspect-ratio: 1 / 1;
+    background: #121c26;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.satellite-screen::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.25) 8%, rgba(0, 0, 0, 0.05) 40%, rgba(0, 0, 0, 0.35) 100%);
+    pointer-events: none;
+}
+
+#layer-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: filter 0.3s ease-in-out, transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+}
+
+.satellite-screen.view-true-color #layer-image {
+    filter: saturate(1.02) contrast(1.03);
+}
+
+.satellite-screen.view-vegetation-index #layer-image {
+    filter: hue-rotate(-45deg) saturate(1.35) contrast(1.12);
+}
+
+.satellite-screen.view-soil-water-content #layer-image {
+    filter: hue-rotate(18deg) saturate(0.9) brightness(0.88) contrast(1.1);
+}
+
+.satellite-screen.view-land-surface-temperature #layer-image {
+    filter: hue-rotate(150deg) saturate(1.5) brightness(0.94);
+}
+
+.satellite-screen.view-crop-biomass #layer-image {
+    filter: hue-rotate(-28deg) saturate(1.26) brightness(1.02);
+}
+
+.resolution-badge {
+    position: absolute;
+    top: -12px;
+    right: 12px;
+    z-index: 2;
+    background: rgba(15, 23, 42, 0.9);
+    border: 1px solid rgba(33, 201, 232, 0.8);
+    color: #ffffff;
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+}
+
+.layer-switcher {
+    display: none;
+}
+
+.layer-legend {
+    position: absolute;
+    left: 50%;
+    bottom: -38px;
+    transform: translateX(-50%);
+    min-width: 260px;
+    border-radius: 14px;
+    background: rgba(58, 64, 69, 0.92);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 16px 16px 14px;
+    text-align: center;
+    z-index: 4;
+}
+
+.layer-label {
+    margin-top: 0;
+    color: #f4f8ff;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 1.65rem;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: 0.2px;
+}
+
+.legend-range {
+    margin-top: 8px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 0.74rem;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.legend-scale {
+    width: 134px;
+    height: 14px;
+    border-radius: 4px;
+    background: linear-gradient(90deg, #efe7c8 0%, #3c7f56 100%);
+}
+
+.legend-range.is-hidden {
+    display: none;
+}
+
+.legend-scale.ndvi {
+    background: linear-gradient(90deg, #f4ecbc 0%, #97b832 50%, #0d4e47 100%);
+}
+
+.legend-scale.soil {
+    background: linear-gradient(90deg, #f2e8c6 0%, #6ca6ad 100%);
+}
+
+.legend-scale.lst {
+    background: linear-gradient(90deg, #9842ab 0%, #f79e7b 50%, #ffe6c0 100%);
+}
+
+.legend-scale.biomass {
+    background: linear-gradient(90deg, #f2e7c6 0%, #85b74b 52%, #0e6f54 100%);
+}
+
+.insight-rail {
+    position: absolute;
+    right: -4px;
+    top: 50%;
+    min-height: 0;
+    width: min(54vw, 760px);
+    max-width: 760px;
+    margin-left: 0;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 2px solid #1bbedd;
+    background: #f6fbff;
+    opacity: 0;
+    transform: translate(74px, -50%);
+    pointer-events: none;
+    z-index: 6;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.chart-panel {
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.chart-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.chart-kicker {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #3f7e96;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+}
+
+.chart-intro h3 {
+    color: #123047;
+    font-size: 1.1rem;
+}
+
+.chart-intro p {
+    color: #406b80;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 0.88rem;
+    line-height: 1.55;
+}
+
+.chart-divider {
+    height: 1px;
+    width: 100%;
+    background: rgba(45, 112, 140, 0.25);
+}
+
+.interactive-viewer.biomass-active .insight-rail {
+    opacity: 1;
+    transform: translate(0, -50%);
+    pointer-events: auto;
+}
+
+.chart-panel.is-animating .history-line,
+.chart-panel.is-animating .active-line {
+    animation: drawPath 0.5s ease;
+}
+
+.chart-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 4px;
+    gap: 12px;
+}
+
+.chart-head h3 {
+    color: #123047;
+    font-size: 1.05rem;
+}
+
+.chart-head span {
+    color: #3f7e96;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 0.82rem;
+    letter-spacing: 0.2px;
+}
+
+.trend-chart {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.axis-line {
+    stroke: rgba(35, 76, 97, 0.6);
+    stroke-width: 1;
+}
+
+.grid-line {
+    stroke: rgba(42, 96, 121, 0.22);
+    stroke-width: 1;
+    stroke-dasharray: 4 6;
+}
+
+.axis-tick,
+.axis-month {
+    fill: #36637b;
+    font-size: 13px;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.history-line {
+    fill: none;
+    stroke: rgba(98, 126, 140, 0.45);
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-dasharray: 1100;
+    stroke-dashoffset: 0;
+    transition: all 0.5s ease;
+}
+
+.active-line {
+    fill: none;
+    stroke: #184f2b;
+    stroke-width: 4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 1100;
+    stroke-dashoffset: 0;
+    transition: all 0.5s ease;
+}
+
+@keyframes drawPath {
+    from {
+        stroke-dashoffset: 1100;
+        opacity: 0.6;
+    }
+    to {
+        stroke-dashoffset: 0;
+        opacity: 1;
+    }
+}
+/* ------------------------------------the end------------------------------------- */
+
+/* Tablet and below (768px) */
+@media (max-width: 768px) {
+    .root-nav {
+        flex-wrap: wrap;
+        padding: 10px 15px;
+    }
+
+    .logo img {
+        height: 100px;
+        margin: -20px -1px;
+    }
+
+    .root-nav ul li {
+        font-size: 1.1rem;
+    }
+
+    .root-middle li a {
+        padding: 12px 10px;
+    }
+
+    .main-root-content {
+        padding: 50px 40px 25px;
+        min-height: 90vh;
+    }
+
+    .h-primary {
+        font-size: 2.8rem;
+        margin-bottom: 15px;
+    }
+
+    .main-root-content p {
+        font-size: 1.2rem;
+    }
+
+    .mainstart {
+        padding: 10px 20px;
+        font-size: 1.05rem;
+        margin: 16px 30px;
+    }
+
+    .contact-btn {
+        padding: 7px 14px;
+        font-size: 0.9rem;
+        border-radius: 18px;
+    }
+
+    .divider {
+        margin: 22px auto 0;
+    }
+
+    .suplogo {
+        padding: 28px 40px 16px;
+        font-size: 1.15rem;
+    }
+
+    .second p {
+        width: 85%;
+    }
+
+    .second .head {
+        font-size: 1.75rem;
+    }
+
+    .second h2 {
+        font-size: 2.7rem;
+    }
+
+    .second p {
+        font-size: 1.18rem;
+    }
+
+    .as {
+        width: 88%;
+        font-size: 1.18rem;
+    }
+
+    .interactive-viewer {
+        margin: 34px auto;
+    }
+
+    .viewer-layout {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .viewer-scroll-track {
+        height: auto;
+    }
+
+    .viewer-sticky {
+        position: static;
+        min-height: auto;
+    }
+
+    .layer-story {
+        gap: 10px;
+        padding-left: 0;
+        margin-left: 10px;
+    }
+
+    .story-item {
+        font-size: 1.3rem;
+    }
+
+    .viewer-stage {
+        min-height: auto;
+        display: block;
+    }
+
+    .viewer-card {
+        padding: 14px;
+    }
+
+    .layer-label {
+        font-size: 0.88rem;
+    }
+
+    .insight-rail {
+        position: static;
+        width: 100%;
+        max-width: none;
+        margin-top: 14px;
+        transform: translateY(10px);
+        opacity: 0;
+    }
+
+    .interactive-viewer.biomass-active .viewer-card {
+        transform: none;
+    }
+
+    .interactive-viewer.biomass-active .insight-rail {
+        transform: translateY(0);
+        opacity: 1;
+    }
+
+    .interactive-viewer.biomass-active .layer-story {
+        opacity: 1;
+        transform: none;
+        pointer-events: auto;
+    }
+
+    .chart-panel {
+        padding: 16px;
+    }
+
+    .chart-head {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .sl2 {
+        grid-template-columns: repeat(2, 1fr);
+        min-height: auto;
+    }
+
+    .a {
+        min-height: 190px;
+    }
+
+    .a:nth-child(2n)::after {
+        display: none;
+    }
+}
+
+/* Mobile (480px and below) */
+@media (max-width: 480px) {
+    .root-nav {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 8px 10px;
+    }
+
+    .logo img {
+        height: 70px;
+        margin: -10px -1px;
+    }
+
+    .root-nav ul li {
+        font-size: 0.8rem;
+    }
+
+    .root-middle li a {
+        padding: 8px 8px;
+    }
+
+    .root-middle li a,
+    .contact-btn {
+        letter-spacing: 0.02em;
+    }
+
+    .contact-btn {
+        padding: 6px 12px;
+        margin-right: 5px;
+        font-size: 0.8rem;
+        border-radius: 15px;
+    }
+
+    .main-root-content {
+        padding: 30px 15px 15px;
+        min-height: 85vh;
+    }
+
+    .h-primary {
+        font-size: 2rem;
+        margin-bottom: 10px;
+    }
+
+    .main-root-content p {
+        font-size: 1rem;
+    }
+
+    .mainstart {
+        padding: 9px 18px;
+        font-size: 0.95rem;
+        margin: 12px 20px;
+    }
+
+    .divider {
+        margin: 20px auto 0;
+    }
+
+    .suplogo {
+        padding: 22px 20px 16px;
+        font-size: 1rem;
+    }
+
+    .second p {
+        width: 100%;
+    }
+
+    .second .head {
+        font-size: 1.4rem;
+    }
+
+    .second h2 {
+        font-size: 2.1rem;
+    }
+
+    .second p {
+        font-size: 1rem;
+    }
+
+    .as {
+        width: 92%;
+        font-size: 1rem;
+    }
+
+    .a::after {
+        display: none;
+    }
+    .a {
+        min-height: 170px;
+    }
+
+    .a:last-child {
+        border-bottom: none;
+    }
+
+    .satellite-screen {
+        aspect-ratio: 1 / 1;
+        height: auto;
+    }
+
+    .viewer-scroll-track {
+        height: auto;
+    }
+
+    .viewer-sticky {
+        position: static;
+        min-height: auto;
+    }
+
+    .layer-switcher {
+        bottom: 10px;
+        max-width: calc(100% - 18px);
+        padding: 6px;
+        gap: 6px;
+    }
+
+    .layer-legend {
+        min-width: 250px;
+        bottom: -28px;
+        padding: 14px 14px 12px;
+    }
+
+    .layer-tab {
+        padding: 7px 11px;
+        font-size: 0.76rem;
+    }
+
+    .layer-label {
+        font-size: 1.35rem;
+    }
+
+    .chart-head h3 {
+        font-size: 1rem;
+    }
+
+    .axis-tick,
+    .axis-month {
+        font-size: 12px;
+    }
+}
+
