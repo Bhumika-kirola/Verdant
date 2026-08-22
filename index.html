@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="assets/img/fevicon.png" type="image/png">
-    <title>agriculture|Verdant.com</title>
+    <title>Verdant | Agriculture</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhai|Bree+Serif&display=swap" rel="stylesheet">
 </head>
@@ -16,64 +16,101 @@
             <a href="index.html"><img src="assets/img/logo (2).png" alt="Verdant.com" height="159"></a>
         </div>
         <ul class="root-middle">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="contact.html">Contact</a></li>
-            <li><a href="blog.html">Blog</a></li>
+            <li><a href="index.html">Home <span class="arrow"></span></a></li>
+            <li><a href="about.html">About <span class="arrow"></span></a></li>
+            <li><a href="services.html">Services <span class="arrow"></span></a></li>
+            <li><a href="contact.html">Contact <span class="arrow"></span></a></li>
+            <li><a href="blog.html">Blog <span class="arrow"></span></a></li>
         </ul>
+
+<!-- Services dropdown -->
+<div class="dropdown-overlay" id="servicesMenu">
+  <div class="dropdown-container">
+    <div class="dropdown-left">
+      <ul>
+        <li data-target="model">Model training panel</li>
+        <li data-target="crop">Crop classification map</li>
+        <li data-target="spectral">Spectral & NDVI time series</li>
+        <li data-target="moisture">Moisture stress index</li>
+        <li data-target="penman">Penman–Monteith evapotranspiration</li>
+        <li data-target="importance">AI model feature importance</li>
+        <li data-target="weather">Weather intelligence panel</li>
+        <li data-target="heatmap">Agricultural & threat heatmap</li>
+        <li data-target="satellite">Zone‑wise live satellite activity</li>
+      </ul>
+    </div>
+    <div class="dropdown-right" id="dropdownText">
+      <p>                 </p>
+    </div>
+  </div>
+</div>
+
+<!-- Blog dropdown -->
+<div class="dropdown-overlay" id="blogMenu">
+  <div class="dropdown-container">
+    <div class="dropdown-right" id="blogText">
+      <p>Blog content will appear here.</p>
+    </div>
+  </div>
+</div>
+
+
         <ul class="root-right">
             <li><a class="contact-btn" href="contact.html">Contact Us</a></li>
             <li></li>
         </ul>
     </nav>
-<div class="main-root-content">
-  <h1 class="h-primary">Maximize Yield, Minimize Risk with Earth Intelligence</h1>
-  <p>Planet’s high-resolution, high-frequency satellite solutions provide critical insights for productive, profitable, and sustainable farming.</p>
-  <button class="mainstart">GET STARTED</button>
-  <p class = "prototype">Prototype developed for Bharatiya Antariksh Hackathon 2026</p>
-  <hr class="divider">
-</div>
+    <img src="assets/img/wip1.jfif" alt="">
+    <div class="main-root-content">
+        <h1 class="h-primary">Maximize Yield, Minimize Risk with Earth Intelligence</h1>
+        <p>Planet’s high-resolution, high-frequency satellite solutions provide critical insights for productive,
+            profitable, and sustainable farming.</p>
+        <button class="mainstart">GET STARTED</button>
+        <p class="prototype">Prototype developed for Bharatiya Antariksh Hackathon 2026</p>
+        <hr class="divider">
+    </div>
 
     <div class="second">
-  <p class="head">PLANET FOR AGRICULTURE</p>
-  <h2>Maximize Yields and Ensure Crop Health with Reliable, High Frequency Satellite Imaging</h2>
-  <p>Planet provides the most current and complete agricultural insights across every region and season. With Planet, you can help growers understand crop health from preseason to harvest, to farm more efficiently, profitably, and sustainably.</p>
-</div>
-        <!-- ------------------------------------- -->
-        <section class="benefits">
-            <div class="benefit">
-                <div class="icon"><img src="assets/logo/highfrequency.svg" alt="High Frequency"></div>
-                <h3>High Frequency</h3>
-                <p>Near-daily in-season revisit rates powered by hundreds of satellites in space.</p>
-            </div>
+        <p class="head">PLANET FOR AGRICULTURE</p>
+        <h2>Maximize Yields and Ensure Crop Health with Reliable, High Frequency Satellite Imaging</h2>
+        <p>Planet provides the most current and complete agricultural insights across every region and season. With
+            Planet, you can help growers understand crop health from preseason to harvest, to farm more efficiently,
+            profitably, and sustainably.</p>
+    </div>
+    <!-- ------------------------------------- -->
+    <section class="benefits">
+        <div class="benefit">
+            <div class="icon"><img src="assets/logo/highfrequency.svg" alt="High Frequency"></div>
+            <h3>High Frequency</h3>
+            <p>Near-daily in-season revisit rates powered by hundreds of satellites in space.</p>
+        </div>
 
-            <div class="benefit">
-                <div class="icon"><img src="assets/logo/globalcoverage.svg" alt="Global Coverage"></div>
-                <h3>Global Coverage</h3>
-                <p>Broad area monitoring of agricultural regions worldwide.</p>
-            </div>
+        <div class="benefit">
+            <div class="icon"><img src="assets/logo/globalcoverage.svg" alt="Global Coverage"></div>
+            <h3>Global Coverage</h3>
+            <p>Broad area monitoring of agricultural regions worldwide.</p>
+        </div>
 
-            <div class="benefit">
-                <div class="icon"><img src="assets/logo/fieldlevel.svg" alt="Field-Level Detail"></div>
-                <h3>Field-Level Detail</h3>
-                <p>0.5 and 3–5 meter resolution satellite images.</p>
-            </div>
+        <div class="benefit">
+            <div class="icon"><img src="assets/logo/fieldlevel.svg" alt="Field-Level Detail"></div>
+            <h3>Field-Level Detail</h3>
+            <p>0.5 and 3–5 meter resolution satellite images.</p>
+        </div>
 
-            <div class="benefit">
-                <div class="icon"><img src="assets/logo/accible.svg" alt="Accessible API Platform"></div>
-                <h3>Accessible API Platform</h3>
-                <p>Simple APIs for seamless integration into your existing workflow.</p>
-            </div>
+        <div class="benefit">
+            <div class="icon"><img src="assets/logo/accible.svg" alt="Accessible API Platform"></div>
+            <h3>Accessible API Platform</h3>
+            <p>Simple APIs for seamless integration into your existing workflow.</p>
+        </div>
 
-            <div class="benefit">
-                <div class="icon"><img src="assets/logo/deephistoric.svg" alt="Deep Historical Archive"></div>
-                <h3>Deep Historical Archive</h3>
-                <p>Over 1,300 images for every acre on earth.</p>
-            </div>
-        </section>
+        <div class="benefit">
+            <div class="icon"><img src="assets/logo/deephistoric.svg" alt="Deep Historical Archive"></div>
+            <h3>Deep Historical Archive</h3>
+            <p>Over 1,300 images for every acre on earth.</p>
+        </div>
+    </section>
 
-        <!-- -------------------------------- -->
+    <!-- -------------------------------- -->
     </div>
     <!-- -----------------------this is the scroll feild ------------------------------>
     <section class="interactive-viewer" aria-label="Interactive satellite layer viewer">
@@ -169,47 +206,55 @@
     <!-------------------- end of this ----------------------------------------------->
     <hr class="second_divider">
     <!-- ---------------------------------THIRD SECTION------------------------------ -->
- <div class="feature-wrapper">
+    <div class="feature-wrapper">
 
-  <div class="feature">
-    <h2 class="feature_heading">OPTIMIZE EVERY STAGE OF THE SEASON</h2>
-    <h3 class="feature_subheading">Drive precise, profitable decisions from preseason to harvest</h3>
-    <p class="para">
-      Planet 3.7 meter resolution satellite imagery enables precision digital agriculture and pest detection at scale.
-      Access to this daily data supports informed crop management decisions, allowing farmers and agronomists to monitor
-      and maximize their crop health each season.
-    </p>
-  </div>
+        <div class="feature">
+            <h2 class="feature_heading">OPTIMIZE EVERY STAGE OF THE SEASON</h2>
+            <h3 class="feature_subheading">Drive precise, profitable decisions from preseason to harvest</h3>
+            <p class="para">
+                Planet 3.7 meter resolution satellite imagery enables precision digital agriculture and pest detection
+                at scale.
+                Access to this daily data supports informed crop management decisions, allowing farmers and agronomists
+                to monitor
+                and maximize their crop health each season.
+            </p>
+        </div>
 
-  <section class="optimization-box">
-    <div class="optimization-grid">
-      <div class="stage">
-        <div class="icon"><img src="assets/logo/definemanagementzone.svg" alt="Define Management Zones"></div>
-        <h3>Define Management Zones</h3>
-        <p>Analyze years of archival data to map soil variability and define precise management zones for seeding and fertility before the season starts.</p>
-      </div>
+        <section class="optimization-box">
+            <div class="optimization-grid">
+                <div class="stage">
+                    <div class="icon"><img src="assets/logo/definemanagementzone.svg" alt="Define Management Zones">
+                    </div>
+                    <h3>Define Management Zones</h3>
+                    <p>Analyze years of archival data to map soil variability and define precise management zones for
+                        seeding and fertility before the season starts.</p>
+                </div>
 
-      <div class="stage">
-        <div class="icon"><img src="assets/logo/feild.svg" alt="Direct Field Scouting"></div>
-        <h3>Direct Field Scouting</h3>
-        <p>Detect early signs of stress — like pests or disease — and guide scouts exactly where they are needed, reducing labor costs and response time.</p>
-      </div>
+                <div class="stage">
+                    <div class="icon"><img src="assets/logo/feild.svg" alt="Direct Field Scouting"></div>
+                    <h3>Direct Field Scouting</h3>
+                    <p>Detect early signs of stress — like pests or disease — and guide scouts exactly where they are
+                        needed, reducing labor costs and response time.</p>
+                </div>
 
-      <div class="stage">
-        <div class="icon"><img src="assets/logo/inputirrigation.svg" alt="Optimize Inputs and Irrigation"></div>
-        <h3>Optimize Inputs and Irrigation</h3>
-        <p>Monitor crop biomass and soil moisture to tailor irrigation and chemical applications, lowering input costs while protecting yield potential.</p>
-      </div>
+                <div class="stage">
+                    <div class="icon"><img src="assets/logo/inputirrigation.svg" alt="Optimize Inputs and Irrigation">
+                    </div>
+                    <h3>Optimize Inputs and Irrigation</h3>
+                    <p>Monitor crop biomass and soil moisture to tailor irrigation and chemical applications, lowering
+                        input costs while protecting yield potential.</p>
+                </div>
 
-      <div class="stage">
-        <div class="icon"><img src="assets/logo/automateanalysis.svg" alt="Automate Analysis"></div>
-        <h3>Automate Analysis</h3>
-        <p>Streamline operations by integrating analysis-ready data directly into your platform to automate vegetation indices like NDVI at scale.</p>
-      </div>
+                <div class="stage">
+                    <div class="icon"><img src="assets/logo/automateanalysis.svg" alt="Automate Analysis"></div>
+                    <h3>Automate Analysis</h3>
+                    <p>Streamline operations by integrating analysis-ready data directly into your platform to automate
+                        vegetation indices like NDVI at scale.</p>
+                </div>
+            </div>
+        </section>
+
     </div>
-  </section>
-
-</div>
 
 
     <!--------------------------CASE STUDY------------------------------------->
