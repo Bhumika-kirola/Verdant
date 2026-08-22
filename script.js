@@ -96,11 +96,19 @@ legend.addTo(map);
 
 document.getElementById('go-btn').addEventListener('click', () => {
     const typedState = document.getElementById('state-input').value.trim().toLowerCase();
+  const selectedState = statesList.find((state) => state.toLowerCase() === typedState);
+  const stationBox = document.querySelector('.station-box');
+  const resultsScreen = document.getElementById('results-screen');
 
     if (typedState === "") {
         alert("Please type a state name!");
         return;
     }
+
+  if (!selectedState) {
+    alert("Please select a valid state or UT from the list!");
+    return;
+  }
 
     if (currentHighlightLayer) {
         map.removeLayer(currentHighlightLayer);
@@ -108,7 +116,7 @@ document.getElementById('go-btn').addEventListener('click', () => {
 
     currentHighlightLayer = L.geoJSON(indiaStatesData, {
         filter: function(feature) {
-            return feature.properties.NAME_1.toLowerCase() === typedState;
+          return feature.properties.NAME_1.toLowerCase() === selectedState.toLowerCase();
         },
         style: {
             color: '#ff3333',
@@ -117,6 +125,11 @@ document.getElementById('go-btn').addEventListener('click', () => {
             fillOpacity: 0.4
         }
     }).addTo(map);
+
+    stationBox.hidden = true;
+    resultsScreen.hidden = false;
+    document.querySelector('.dashboard-container').classList.add('results-active');
+    requestAnimationFrame(() => resultsScreen.classList.add('is-visible'));
 });
 
 
@@ -124,19 +137,21 @@ document.getElementById('go-btn').addEventListener('click', () => {
 // TIME DIMENSION LAYER (NDVI)
 // ===============================
 
-var ndviLayer = L.tileLayer.wms("https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi", {
+if (L.timeDimension && L.timeDimension.layer) {
+  var ndviLayer = L.tileLayer.wms("https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi", {
     layers: "MODIS_Terra_NDVI_16Day",
     format: "image/png",
     transparent: true,
-    time: "" // TimeDimension will inject the date
-});
+    time: ""
+  });
 
-var tdNdviLayer = L.timeDimension.layer.wms(ndviLayer, {
+  var tdNdviLayer = L.timeDimension.layer.wms(ndviLayer, {
     updateTimeDimension: true,
     requestTimeFromCapabilities: true
-});
+  });
 
-tdNdviLayer.addTo(map);
+  tdNdviLayer.addTo(map);
+}
 // ---------------------------------------------------have to add the time --------------------------------------------------------------
 
 /* ==========================================================================

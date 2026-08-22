@@ -7,10 +7,8 @@
     <link rel="icon" href="assets/img/fevicon.png" type="image/png">
     <title>Dashboard - Station Data</title>
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-    <link rel="stylesheet" href="https://unpkg.com/leaflet-control-search/dist/leaflet-search.min.css" />
-<script src="https://unpkg.com/leaflet-control-search/dist/leaflet-search.min.js"></script>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet-timedimension/dist/leaflet.timedimension.control.min.css" />
-<script src="https://cdn.jsdelivr.net/npm/leaflet-timedimension/dist/leaflet.timedimension.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet-search@4.0.0/dist/leaflet-search.src.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet-timedimension@1.1.1/dist/leaflet.timedimension.control.min.css" />
 
     <link rel="stylesheet" href="main.css" />
     <link rel="stylesheet" href="style.css" />
@@ -62,11 +60,16 @@
                 </div>
                 <button id="go-btn">Locate</button>
             </div>
-            <!-- Space reserved for future image upload -->
+            <div id="results-screen" class="results-screen" aria-live="polite" hidden>
+                <!-- Start the backend part from here. -->
+            </div>
         </div>
     </div>
     <script src="india-data.js"></script>
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet-search@4.0.0/dist/leaflet-search.src.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/iso8601-js-period@0.2.1/iso8601.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-timedimension@1.1.1/dist/leaflet.timedimension.min.js"></script>
     <script src="script.js"></script>
 </body>
 
