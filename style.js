@@ -231,9 +231,43 @@ function initializeSatelliteViewer() {
 	onScroll();
 }
 
+
 const servicesMenu = document.getElementById('servicesMenu');
 const blogMenu = document.getElementById('blogMenu');
+const aboutMenu = document.getElementById('aboutMenu');
+const contactMenu = document.getElementById('contactMenu');
+const contactLink = document.getElementById('contactLink');
 const menuLinks = document.querySelectorAll('.root-middle li a');
+
+menuLinks.forEach(link => {
+  link.addEventListener('click', (e) => {
+    const text = e.target.textContent.trim();
+    e.preventDefault();
+
+    // Hide all menus
+    servicesMenu.style.display = 'none';
+    blogMenu.style.display = 'none';
+    aboutMenu.style.display = 'none';
+    contactMenu.style.display = 'none';
+
+    // Show the one clicked
+    if (text === 'Services') {
+      servicesMenu.style.display = 'flex';
+    } else if (text === 'Blog') {
+      blogMenu.style.display = 'flex';
+    } else if (text === 'About') {
+      aboutMenu.style.display = 'flex';
+    } else if (text === 'Contact') {
+      contactMenu.style.display = 'flex';
+    }
+  });
+});
+
+contactLink.addEventListener('click', () => {
+  contactMenu.style.display = 'none';
+  aboutMenu.style.display = 'flex';
+});
+
 
 menuLinks.forEach(link => {
   link.addEventListener('click', (e) => {
@@ -262,8 +296,7 @@ document.addEventListener('click', (e) => {
 });
 
 
-const dropdownText = document.getElementById('dropdownText');
-const items = document.querySelectorAll('.dropdown-left li');
+
 
 const serviceTexts = {
   model: {
@@ -344,3 +377,52 @@ setInterval(nextSlide, 2000);
 
 // Initialize
 showSlide(currentSlide);
+
+
+
+
+
+
+
+
+
+// Toggle menus
+menuLinks.forEach(link => {
+  link.addEventListener('click', (e) => {
+    const text = e.target.textContent.trim();
+    e.preventDefault();
+
+    // Hide all menus first
+    servicesMenu.style.display = 'none';
+    blogMenu.style.display = 'none';
+    aboutMenu.style.display = 'none';
+    contactMenu.style.display = 'none';
+
+    // Show the one clicked
+    if (text === 'Services') {
+      servicesMenu.style.display = 'flex';
+    } else if (text === 'Blog') {
+      blogMenu.style.display = 'flex';
+    } else if (text === 'About') {
+      aboutMenu.style.display = 'flex';
+    } else if (text === 'Contact') {
+      contactMenu.style.display = 'flex';
+    }
+  });
+});
+
+// Hide dropdown when clicking outside
+document.addEventListener('click', (e) => {
+  if (!e.target.closest('.root-middle') && !e.target.closest('.dropdown-overlay')) {
+    servicesMenu.style.display = 'none';
+    blogMenu.style.display = 'none';
+    aboutMenu.style.display = 'none';
+    contactMenu.style.display = 'none';
+  }
+});
+
+// Contact → About jump
+contactLink.addEventListener('click', () => {
+  contactMenu.style.display = 'none';
+  aboutMenu.style.display = 'flex';
+});
