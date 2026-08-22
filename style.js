@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", function () {
   const getStartedButton = document.querySelector(".mainstart");
-  const contactUsButton = document.querySelector('.contact-us'); // make sure your HTML has this class!
+  const contactUsButton = document.querySelector('.contact-us');
   const aboutMenu = document.getElementById('aboutMenu');
   const contactMenu = document.getElementById('contactMenu');
 
@@ -10,17 +10,36 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
-  // ✅ Contact Us button → About section
   if (contactUsButton) {
     contactUsButton.addEventListener('click', (e) => {
       e.preventDefault();
-      contactMenu.style.display = 'none';
-      aboutMenu.style.display = 'flex';
+      aboutMenu.style.display = 'none';
+      contactMenu.style.display = 'flex';
     });
   }
 
+  // ✅ Slideshow logic
+  const slides = document.querySelectorAll('.slideshow-container .slide');
+  let currentSlide = 0;
+
+  function showSlide(index) {
+    slides.forEach((slide, i) => {
+      slide.classList.remove('show');
+      if (i === index) slide.classList.add('show');
+    });
+  }
+
+  function nextSlide() {
+    currentSlide = (currentSlide + 1) % slides.length;
+    showSlide(currentSlide);
+  }
+
+  setInterval(nextSlide, 3000); // every 3 seconds
+  showSlide(currentSlide);
+
   initializeSatelliteViewer();
 });
+
 
 
 //--------------------------------the feild--------------------------
@@ -276,11 +295,6 @@ menuLinks.forEach(link => {
   });
 });
 
-contactLink.addEventListener('click', () => {
-  contactMenu.style.display = 'none';
-  aboutMenu.style.display = 'flex';
-});
-
 
 menuLinks.forEach(link => {
   link.addEventListener('click', (e) => {
@@ -366,34 +380,6 @@ items.forEach(item => {
     `;
   });
 });
-
-
-
-// Slideshow logic
-const slides = document.querySelectorAll('.slideshow-container .slide');
-let currentSlide = 0;
-
-function showSlide(index) {
-  slides.forEach((slide, i) => {
-    slide.classList.remove('show');
-    if (i === index) slide.classList.add('show');
-  });
-}
-
-function nextSlide() {
-  currentSlide = (currentSlide + 1) % slides.length;
-  showSlide(currentSlide);
-}
-
-// Change image every 1 second
-setInterval(nextSlide, 2000);
-
-// Initialize
-showSlide(currentSlide);
-
-
-
-
 
 
 // Toggle menus
