@@ -1,14 +1,27 @@
 document.addEventListener("DOMContentLoaded", function () {
-	const getStartedButton = document.querySelector(".mainstart");
+  const getStartedButton = document.querySelector(".mainstart");
+  const contactUsButton = document.querySelector('.contact-us'); // make sure your HTML has this class!
+  const aboutMenu = document.getElementById('aboutMenu');
+  const contactMenu = document.getElementById('contactMenu');
 
-	if (getStartedButton) {
-		getStartedButton.addEventListener("click", function () {
-			window.location.href = "get_started.html";
-		});
-	}
+  if (getStartedButton) {
+    getStartedButton.addEventListener("click", function () {
+      window.location.href = "get_started.html";
+    });
+  }
 
-	initializeSatelliteViewer();
+  // ✅ Contact Us button → About section
+  if (contactUsButton) {
+    contactUsButton.addEventListener('click', (e) => {
+      e.preventDefault();
+      contactMenu.style.display = 'none';
+      aboutMenu.style.display = 'flex';
+    });
+  }
+
+  initializeSatelliteViewer();
 });
+
 
 //--------------------------------the feild--------------------------
 function initializeSatelliteViewer() {
@@ -383,9 +396,6 @@ showSlide(currentSlide);
 
 
 
-
-
-
 // Toggle menus
 menuLinks.forEach(link => {
   link.addEventListener('click', (e) => {
@@ -421,7 +431,6 @@ document.addEventListener('click', (e) => {
   }
 });
 
-// Contact → About jump
 contactLink.addEventListener('click', () => {
   contactMenu.style.display = 'none';
   aboutMenu.style.display = 'flex';
